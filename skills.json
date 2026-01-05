@@ -1,0 +1,14 @@
+{
+  "name": "human-writer",
+  "version": "1.0.0",
+  "description": "Writing assistant skills for Claude Code - produces clear, human-sounding prose without AI-generated language patterns",
+  "author": "wangzekai",
+  "license": "MIT",
+  "skills": [
+    "de-ai-ify",
+    "deep-research",
+    "writing-draft",
+    "writing-edit",
+    "writing-outline"
+  ]
+}
